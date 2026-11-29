@@ -433,3 +433,7 @@ p { margin: 0 0 1em; }
   .reveal { opacity: 1 !important; transform: none !important; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* Designer credit */
+.footer-bottom .credit { flex-basis: 100%; text-align: center; color: rgba(255,255,255,.5); }
+.footer-bottom .credit a { color: var(--gold-soft); }
